@@ -7,7 +7,7 @@ sphinx==3.2.1
 # Docutils version is pinned to a version compatible with Sphinx
 # version 3.2.1. It can be removed after bumping Sphinx version to at
 # least 3.5.4.
-docutils==0.17.1
+docutils==0.23.1
 
 blurb
 
